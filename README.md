@@ -13,13 +13,13 @@ filtering, receipt image uploads, and view dashboard with charts.
 - Maven
 
 **Frontend**
-- Plain HTML/CSS/JavaScript (no framework)
+- HTML/CSS/JavaScript
 - Chart.js (via CDN) for dashboard visualizations
 
 ## Features
 
 - User registration & login (JWT-based auth)
-- Full CRUD on transactions and categories
+- Full CRUD on transactions and categories, including a category management UI
 - Filter/search transactions by category, type, and date range
 - Receipt image upload per transaction
 - Dashboard with income/expense totals, balance, monthly trend chart,
@@ -42,7 +42,7 @@ Oblong/
 Create a PostgreSQL database:
 
 ```sql
-CREATE DATABASE expense_tracker;
+CREATE DATABASE oblong;
 ```
 
 Update credentials in `backend/src/main/resources/application.properties` if needed
@@ -70,8 +70,7 @@ python3 -m http.server 5500
 
 Then open `http://localhost:5500/index.html`.
 
-> If your frontend runs on a different port, update the allowed origins in
-> `SecurityConfig.corsConfigurationSource()` on the backend.
+If your frontend runs on a different port, update the allowed origins in `SecurityConfig.corsConfigurationSource()` on the backend.
 
 ## API Overview
 
@@ -87,7 +86,7 @@ Then open `http://localhost:5500/index.html`.
 | POST   | `/api/transactions`        | Create a transaction               |
 | PUT    | `/api/transactions/{id}`   | Update a transaction               |
 | DELETE | `/api/transactions/{id}`   | Delete a transaction               |
-| GET    | `/api/dashboard/summary`   | Aggregated totals for dashboard    |
+| GET    | `/api/dashboard`           | Aggregated totals for dashboard    |
 | POST   | `/api/files/receipts`      | Upload a receipt image             |
 
 All endpoints except `/api/auth/**` require an `Authorization: Bearer <token>` header.
@@ -96,3 +95,4 @@ All endpoints except `/api/auth/**` require an `Authorization: Bearer <token>` h
 
 This project was built as part of a technical assessment. Core logic, architecture,
 and implementation decisions are original work.
+sions are original work.
