@@ -1,0 +1,15 @@
+## Backend (Maven / Java)
+backend/target/
+backend/uploads/
+*.class
+*.log
+
+## IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+## Env
+.env
+application-local.properties

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register | Oblong</title>
+  <link rel="icon" type="image/png" href="img/logo.png"/>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-page">
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <img src="img/logo.png" alt="Oblong Logo" class="auth-logo"/>
+      <h1>Create an account</h1>
+      <p style="color: var(--muted); font-size: 14px;">What are you waiting for? Start tracking your finances now.</p>
+
+      <form id="registerForm">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" minlength="6" required />
+        </div>
+        <button type="submit" class="btn btn-full">Register</button>
+        <div class="error-text" id="errorText"></div>
+      </form>
+
+      <p style="font-size: 14px; margin-top: 16px;">
+        Already have an account? <a href="index.html" class="link">Log in</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
