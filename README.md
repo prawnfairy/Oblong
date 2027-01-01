@@ -1,4 +1,4 @@
-# Oblong (Expense Tracker) — Full-Stack Assessment Project
+# Oblong (Expense Tracker) — Full-Stack Project
 
 A personal finance application to track expenses. Users are able to register, log in, and manage income according to categories,
 filtering, receipt image uploads, and view dashboard with charts.
@@ -93,6 +93,4 @@ All endpoints except `/api/auth/**` require an `Authorization: Bearer <token>` h
 
 ## Notes
 
-This project was built as part of a technical assessment. Core logic, architecture,
-and implementation decisions are original work.
-sions are original work.
+This project was built as part of a side project.
